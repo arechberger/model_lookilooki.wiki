@@ -7,6 +7,7 @@
 ### Tensorboard
 
 ### ML flow
+- use callbacks to log metric
 
 ### DVC
 
@@ -14,7 +15,9 @@
 - ipython widgets (were mentioned in the video)
 - alternative [steamlit](https://streamlit.io/) (inspired by [this](https://towardsdatascience.com/coding-ml-tools-like-you-code-ml-models-ddba3357eace) medium post)
 - command line tool using [pipx](https://pypi.org/project/pipx/) and [click](https://click.palletsprojects.com/en/7.x/)
-- restapi
+#### Restapi
+- https://towardsdatascience.com/deploying-machine-learning-models-with-docker-5d22a4dacb5
+- https://www.patricksoftwareblog.com/how-to-configure-nginx-for-a-flask-web-application/
 
 ## Problem to tackle
 rotated images / documents
