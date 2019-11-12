@@ -8,6 +8,7 @@
 
 ### ML flow
 - use callbacks to log metric
+- Setup a mlflow server: https://mc.ai/setup-mlflow-in-production/
 
 ### DVC
 
